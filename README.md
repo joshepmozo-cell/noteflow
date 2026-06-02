@@ -10,6 +10,10 @@ NoteFlow es una app para capturar y organizar tres tipos de contenido:
 - **Tareas** — checklists con progreso visual
 - **Ideas** — notas rápidas con color y etiquetas
 
+## Gestión del proyecto
+
+Tablero Trello: [https://trello.com/b/qCICMDzx/noteflow](https://trello.com/b/qCICMDzx/noteflow)
+
 ## Stack
 
 - React Native + Expo SDK 56
@@ -49,6 +53,7 @@ noteflow/
 - [Definición de la idea](docs/idea.md)
 - [Configuración de IA](docs/ai-setup.md)
 - [Teoría de React Native](docs/react-native-teoria.md)
+- [Gestión del proyecto](docs/project-management.md)
 
 ## Instalación
 
